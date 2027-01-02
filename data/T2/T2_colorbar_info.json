@@ -1,0 +1,36 @@
+{
+  "variable": "T2",
+  "colorbar_min": -26.0,
+  "colorbar_max": 23.0,
+  "unit": "\u00b0C",
+  "percentiles_used": "2-98%",
+  "actual_data_min": -37.729705810546875,
+  "actual_data_max": 27.696197509765625,
+  "ticks": [
+    -26,
+    -21,
+    -16,
+    -11,
+    -6,
+    -1,
+    4,
+    9,
+    14,
+    19
+  ],
+  "use_log_scale": false,
+  "log_linear_threshold": null,
+  "tick_labels": [
+    "-26\u00b0C",
+    "-21\u00b0C",
+    "-16\u00b0C",
+    "-11\u00b0C",
+    "-6\u00b0C",
+    "-1\u00b0C",
+    "4\u00b0C",
+    "9\u00b0C",
+    "14\u00b0C",
+    "19\u00b0C"
+  ],
+  "resolution_m": 1500
+}
